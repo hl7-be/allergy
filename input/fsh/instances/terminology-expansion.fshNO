@@ -1,5 +1,6 @@
 Instance: terminology-expansion
 InstanceOf: Parameters
+Description: "Terminology expansion parameters"
 Usage: #example
 * parameter[+].name = "includeDesignations"
 * parameter[=].valueBoolean = true
