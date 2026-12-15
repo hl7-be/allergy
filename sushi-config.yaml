@@ -10,13 +10,13 @@
 id: hl7.fhir.be.allergy
 canonical: https://www.ehealth.fgov.be/standards/fhir/allergy
 #url: https://www.ehealth.fgov.be/standards/fhir/allergy
-name: Allergy (Patient Dossier)
+name: Allergy
 title: "Allergy (Patient Dossier)"
 description: Allergy (Patient Dossier)
 status: active
 license: CC0-1.0
-date: 2026-08-21
-version: 1.2.1
+date: 2026-12-11
+version: 1.3.0
 
 # Although fhirVersions is 0..* in the ImplementationGuide resource
 # it can be a single item OR and array here (but so far SUSHI only
@@ -132,8 +132,8 @@ pages:
   index.md:
     title: Home
   guidance.md:
-  changes.xml:
-  downloads.xml:
+  changes.md:
+  downloads.md:
   
 # The ImplementationGuide resource defines several other properties
 # not represented above. These properties can be used as-is and
@@ -159,11 +159,11 @@ pages:
 menu:
   Home: index.html
   Guidance: guidance.html
-  Artifacts:
-    Data Models: artifacts.html#structures-logical-models
-    Profiles: artifacts.html#structures-resource-profiles
-    Extensions: artifacts.html#structures-extension-definitions
-    Value Sets: artifacts.html#terminology-value-sets
+  Artifacts: artifacts.html
+    #Data Models: artifacts.html#structures-logical-models
+    #Profiles: artifacts.html#structures-resource-profiles
+    #Extensions: artifacts.html#structures-extension-definitions
+    #Value Sets: artifacts.html#terminology-value-sets
   Downloads: downloads.html
   Changes: changes.html
   History: https://www.ehealth.fgov.be/standards/fhir/allergy/history.html
@@ -188,7 +188,7 @@ FSHOnly: false
 #applyExtensionMetadataToRoot: false
 
 dependencies: 
-  hl7.fhir.be.core: 2.2.0
+  hl7.fhir.be.core: 2.3.0
 
 parameters:
   shownav: 'true'
@@ -196,6 +196,9 @@ parameters:
   apply-jurisdiction: 'true'
   apply-publisher: 'true'
   apply-version: 'true'
-  path-expansion-params: Parameters-terminology-expansion.json  
   excludettl: true
   pin-canonicals: pin-multiples
+  path-expansion-params: ../../Parameters-terminology-expansion.json  
+  auto-oid-root: 2.16.840.1.113883.4.642.40.200.3
+  globals-in-artifacts: true
+  term-params-in-artifacts: true

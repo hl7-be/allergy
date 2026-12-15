@@ -1,5 +1,5 @@
 Logical: BeModelAllergyIntolerance
-Id: be-model-allergyintolerance
+Id: BeModelAllergyIntolerance
 Parent: Element
 Title: "Allergy Intolerance Logical Model"
 Description:    "Allergy / Intolerance information model"
