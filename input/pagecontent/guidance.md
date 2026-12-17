@@ -17,7 +17,13 @@ The first group SHALL be indicated by using one of the following namespaces from
 
 
 
-The second group SHALL be indicated by using a value from the [BeAllergyIntoleranceCode](./ValueSet-be-allergyintolerancecode.html)
+The second group SHALL be coded with a value from the [BeAllergyIntoleranceCode](./ValueSet-be-allergyintolerancecode.html) when one applies.
+
+#### Allergies without a code
+
+When no code from [BeAllergyIntoleranceCode](./ValueSet-be-allergyintolerancecode.html) applies - for example, an unidentified agent, or historic allergies registered before structured coding - `code` MAY be sent with only `code.text`, without `coding`. This is allowed by the extensible binding. It does not apply to medication related allergies, which SHALL be coded with CNK, ATC or CTI-extended.
+
+See the example [allergyintolerance-text-only](./AllergyIntolerance-allergyintolerance-text-only.html).
 
 ### Allergy and intolerance types
 
